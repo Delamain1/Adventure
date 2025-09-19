@@ -1,0 +1,21 @@
+Text Adventure Game
+    Description:
+        This is a text-based adventure game developed in C, inspired by classic text adventures. In the game, the player interacts with the world through text commands, explores locations, collects items, and solves puzzles.
+
+    Key Features:
+        Commands: The player types text commands to interact with the game world (e.g., moving, using items, interacting with objects).
+        Locations: The player can move between various locations, each of which may have its own exits, items, and objects.
+        Items: The game features items that can be collected, used, or carried between locations.
+        Backpack: The player can carry a limited number of items in their backpack.
+
+    Project Structure:
+        The project consists of several modules, each implementing a separate functionality of the game:
+
+            backpack.c/h – Managing the player's backpack.
+            command.c/h – Processing the player's commands.
+            container.c/h – Managing containers for objects.
+            game.c/h – Main game logic.
+            item.c/h – Managing items.
+            parser.c/h – Parsing the player's input.
+            room.c/h – Describing rooms and locations.
+            world.c/h – Managing the game world.
